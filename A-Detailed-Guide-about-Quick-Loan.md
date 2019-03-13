@@ -6,7 +6,7 @@ Keeping the Borrowers personal and banking information is another fantastic bene
 ## Flexibility
 Short term Loans are incredibly flexible, and they can be repaid effortlessly. For instance, you can choose to pay the money back following your next paycheck. Borrowers are not restricted to how to use their payday loans thereby, Letting Them use money as they wish
 ## No Debt Involved
-The amount Of money borrowed is contingent on the debtor's income. Anyone who is applying for a fast loan may repay when he/she desires to. It is the ideal way of avoiding the cycle of all debts. Failure to control one's debts may create more problems in the future. It is, therefore, essential to understanding that your state's legislation to avoid high fees and interests rates before applying for a [Quick Loan](//www.my-quickloan.com).
+The amount Of money borrowed is contingent on the debtor's income. Anyone who is applying for a fast loan may repay when he/she desires to. It is the ideal way of avoiding the cycle of all debts. Failure to control one's debts may create more problems in the future. It is, therefore, essential to understanding that your state's legislation to avoid high fees and interests rates before applying for a [Quick Loan](//.my-quickloan.com).
 ## Convenient
 Lenders are Not restricted to work during the day. Most of them operate during the week hence allowing their customers to borrow money in the event of emergencies that happen during odd hours. Banks and other financial institutions have online portal sites which will enable their customers to borrow money each time they want. This service has helped them in boosting their online presence.
 ## COMPARISON OPTIONS
